@@ -125,7 +125,7 @@ Currently learning: NestJS and Go.
 
 ### GitHub Activity
 
-![GitHub Stats](https://awesome-github-stats.azurewebsites.net/user-stats/Ahmed-Hamdy101?cardType=level&theme=github-dark)
+  [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api/?username=Ahmed-Hamdy101&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Ahmed's+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed)](https://github-stats-extended.vercel.app/api/?username=Ahmed-Hamdy&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Ahmed's+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed)
 
 ![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app/?user=Ahmed-Hamdy101&theme=dark)
 
